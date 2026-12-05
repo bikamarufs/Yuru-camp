@@ -162,16 +162,29 @@ a{
     -ms-flex-align: center;
     align-items: center;
 }
-.app-logo{
-    display: block;
-    width: 5.5rem;
+.app-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: auto;
     height: 5.5rem;
     margin-right: 2rem;
+    text-decoration: none;
+    flex-shrink: 0;
 }
-.app-logo__img{
-    width: 100%;
-    height: 100%;
+.app-logo__img {
+    width: 3.5rem;
+    height: 3.5rem;
+    flex-shrink: 0;
 }
+.app-logo__text {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+    letter-spacing: 1px;
+}  
 .menu{
     display: none;
 }
@@ -507,12 +520,12 @@ a{
     background-color: white;
     position: absolute;
     bottom: -0.8rem;
-    left: 0;
+    left: 2rem;
     right: 0;
     margin: 0 auto;
-    font-family: "Roboto Medium ";
-    text-align: center;
-    width: 10rem;
+    font-family: "RobotoMedium ";
+    text-align: left;
+    width: max-content;
     padding: 0.5rem 2rem;
     border-radius: 1rem;
     color: var(--orange);
@@ -775,6 +788,11 @@ a{
     .services__item{
         margin-bottom: 0;
     }
+    .services__item__image {
+    width: 8rem;
+    height: 8rem;
+    object-fit: contain;
+}
     .place{
         margin-bottom: 0;
     }
