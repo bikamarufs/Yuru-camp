@@ -1,0 +1,429 @@
+
+/* ====================================== */
+/*          PEMBUKA HALAMAN KATALOG       */
+/* ====================================== */
+
+.catalog-intro {
+    max-width: 85rem;
+    margin: 0 auto;
+    padding: 5rem 2rem 7rem;
+    text-align: center;
+    color: white;
+}
+
+.catalog-intro__tag {
+    display: inline-block;
+    padding: 1rem 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255,255,255,0.6);
+    border-radius: 3rem;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.catalog-intro .header__title {
+    font-size: 4rem;
+    line-height: 1.3;
+    margin-bottom: 2rem;
+}
+
+.catalog-intro .header__title span {
+    display: block;
+    color: #f8c9a9;
+}
+
+.catalog-intro .header__caption {
+    max-width: 70rem;
+    margin: 0 auto 1.5rem;
+    font-size: 1.7rem;
+    line-height: 1.7;
+}
+
+.catalog-intro__description {
+    max-width: 75rem;
+    margin: 0 auto;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.9);
+}
+
+/* INFORMASI KATALOG */
+
+.catalog-intro__info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.catalog-intro__info span {
+    padding: 1rem 1.8rem;
+    border-radius: 3rem;
+    background: rgba(255,255,255,0.15);
+    font-size: 1.3rem;
+}
+
+/* TOMBOL JELAJAHI */
+
+.catalog-intro__button {
+    display: inline-block;
+    padding: 1.3rem 3rem;
+    border-radius: 3rem;
+    background: #e76f51;
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.catalog-intro__button:hover {
+    background: #d45d40;
+    transform: translateY(-3px);
+}
+
+/* ====================================== */
+/*             PENCARIAN PRODUK           */
+/* ====================================== */
+
+.catalog-search {
+    position: relative;
+    z-index: 2;
+    max-width: 45rem;
+    margin: 2rem auto 4rem;
+    padding: 0 1.5rem;
+}
+
+.catalog-search input {
+    width: 100%;
+    padding: 1.4rem 1.8rem;
+    border: 1px solid #ddd;
+    border-radius: 1.5rem;
+    font-family: "Roboto";
+    font-size: 1.6rem;
+    background-color: white;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.catalog-search input:focus {
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px rgba(231, 111, 81, 0.15);
+}
+
+/* ====================================== */
+/*             KARTU PRODUK               */
+/* ====================================== */
+
+.place {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.place:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.place__banner {
+    overflow: hidden;
+    border-radius: 2rem;
+}
+
+.place__img {
+    transition: transform 0.3s ease;
+}
+
+.place:hover .place__img {
+    transform: scale(1.03);
+}
+
+.place__price {
+    font-weight: bold;
+}
+
+.place__link {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.place__link:hover {
+    background-color: var(--orange);
+    color: white;
+}
+
+/* ====================================== */
+/*                ANIMASI                 */
+/* ====================================== */
+
+.catalog-intro {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====================================== */
+/*             RESPONSIVE                 */
+/* ====================================== */
+
+@media (max-width: 768px) {
+    .catalog-intro {
+        padding: 4rem 1.5rem;
+    }
+
+    .catalog-intro .header__title {
+        font-size: 3rem;
+    }
+
+    .catalog-intro .header__caption {
+        font-size: 1.5rem;
+    }
+
+    .catalog-intro__description {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .catalog-intro {
+        padding: 3rem 1.5rem;
+    }
+
+    .catalog-intro .header__title {
+        font-size: 2.5rem;
+    }
+
+    .catalog-intro__info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .catalog-intro__info span {
+        width: fit-content;
+    }
+}
+/* PERBAIKAN POSISI PEMBUKA KATALOG */
+
+.header .container .catalog-intro {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 85rem;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 5rem 2rem 7rem;
+    text-align: center;
+    color: white;
+}
+
+.catalog-intro .header__title {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 4rem;
+    line-height: 1.3;
+    margin: 0 auto 2rem;
+}
+
+.catalog-intro .header__caption,
+.catalog-intro__description {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ====================================== */
+/*       PEMBUKA KATALOG DI BAWAH HEADER  */
+/* ====================================== */
+
+.catalog-welcome {
+    background-color: #fffaf5;
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+.catalog-welcome .container {
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+.catalog-welcome__tag {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 3rem;
+    background-color: #f8e1db;
+    color: #c96b50;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+.catalog-welcome h1 {
+    font-size: 4rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.catalog-welcome__subtitle {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #e76f51;
+    margin-bottom: 2rem;
+}
+
+.catalog-welcome__description {
+    max-width: 75rem;
+    margin: 0 auto;
+    font-size: 1.6rem;
+    line-height: 1.9;
+    color: #666;
+}
+
+.catalog-welcome__info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.catalog-welcome__info div {
+    min-width: 15rem;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.catalog-welcome__info strong {
+    display: block;
+    font-size: 2rem;
+    color: #e76f51;
+    margin-bottom: 0.8rem;
+}
+
+.catalog-welcome__info span {
+    font-size: 1.4rem;
+    color: #666;
+}
+
+.catalog-welcome__button {
+    display: inline-block;
+    padding: 1.5rem 3rem;
+    background-color: #e76f51;
+    color: white;
+    border-radius: 3rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.catalog-welcome__button:hover {
+    background-color: #d45d40;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .catalog-welcome {
+        padding: 4rem 1.5rem;
+    }
+
+    .catalog-welcome h1 {
+        font-size: 3rem;
+    }
+
+    .catalog-welcome__subtitle {
+        font-size: 1.7rem;
+    }
+
+    .catalog-welcome__description {
+        font-size: 1.4rem;
+    }
+
+    .catalog-welcome__info {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .catalog-welcome h1 {
+        font-size: 2.5rem;
+    }
+
+    .catalog-welcome__info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .catalog-welcome__info div {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ====================================== */
+/*       PERAPIAN TATA LETAK KATALOG      */
+/* ====================================== */
+
+.destinations__places {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+    padding: 1.5rem;
+}
+
+.place {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.place__title {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.place__caption {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Tampilan tablet */
+@media (max-width: 900px) {
+    .destinations__places {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 576px) {
+    .destinations__places {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 1rem;
+    }
+
+    .place {
+        padding: 1.5rem;
+    }
+}
