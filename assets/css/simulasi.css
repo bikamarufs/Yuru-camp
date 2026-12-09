@@ -1,0 +1,272 @@
+
+/* ========================================
+   CAMPING RENT - SIMULASI BIAYA
+======================================== */
+
+.cr-simulation {
+    padding: 90px 8%;
+    background: #F5F2E8;
+}
+
+.cr-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.cr-simulation-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.cr-subtitle {
+    color: #E9825B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cr-simulation-heading h2 {
+    font-size: 34px;
+    color: #123D2A;
+    margin: 12px 0;
+}
+
+.cr-simulation-heading p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* LAYOUT KALKULATOR */
+
+.cr-calculator {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.cr-calculator-left,
+.cr-calculator-right {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(18, 61, 42, 0.06);
+}
+
+.cr-calculator h3 {
+    color: #123D2A;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.cr-description {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+/* BARANG */
+
+.cr-item-row {
+    display: grid;
+    grid-template-columns: 1fr 85px 40px;
+    gap: 10px;
+    margin-bottom: 12px;
+    align-items: center;
+}
+
+.cr-item-row select,
+.cr-item-row input {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #E5E5E5;
+    border-radius: 9px;
+    font-size: 13px;
+    background: #fff;
+    color: #333;
+    min-width: 0;
+}
+
+.cr-remove-button {
+    border: none;
+    background: #FCE9E4;
+    color: #D65C43;
+    border-radius: 9px;
+    height: 42px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.cr-remove-button:hover {
+    background: #F5D4CB;
+}
+
+/* TOMBOL TAMBAH */
+
+.cr-add-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: 1px dashed #123D2A;
+    border-radius: 10px;
+    color: #123D2A;
+    background: #F5F8F4;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cr-add-button:hover {
+    background: #E5EEE7;
+}
+
+/* DURASI */
+
+.cr-duration {
+    margin-top: 30px;
+}
+
+.cr-duration label {
+    display: block;
+    font-weight: 600;
+    color: #123D2A;
+    margin-bottom: 10px;
+}
+
+.cr-days-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cr-days-input input {
+    width: 100px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+}
+
+/* RINGKASAN */
+
+.cr-calculator-right {
+    background: #123D2A;
+    color: white;
+    position: sticky;
+    top: 25px;
+}
+
+.cr-calculator-right h3 {
+    color: white;
+}
+
+.cr-calculator-right .cr-description {
+    color: #C7D6CB;
+}
+
+.cr-summary-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cr-summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 13px;
+}
+
+.cr-summary-item span {
+    color: #D4E0D6;
+}
+
+.cr-summary-item strong {
+    text-align: right;
+}
+
+.cr-empty {
+    color: #C7D6CB;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.cr-summary-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 20px 0;
+}
+
+.cr-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-size: 13px;
+    color: #D4E0D6;
+}
+
+.cr-summary-row strong {
+    color: white;
+}
+
+.cr-total {
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 12px;
+}
+
+.cr-total span {
+    font-size: 13px;
+    color: #D4E0D6;
+}
+
+.cr-total h2 {
+    color: #FFD18C;
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.cr-disclaimer {
+    font-size: 11px;
+    color: #B9CBBE;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .cr-simulation {
+        padding: 65px 5%;
+    }
+
+    .cr-simulation-heading h2 {
+        font-size: 27px;
+    }
+
+    .cr-calculator {
+        grid-template-columns: 1fr;
+    }
+
+    .cr-calculator-left,
+    .cr-calculator-right {
+        padding: 22px;
+    }
+
+    .cr-calculator-right {
+        position: static;
+    }
+
+    .cr-item-row {
+        grid-template-columns: minmax(0, 1fr) 65px 35px;
+        gap: 6px;
+    }
+
+    .cr-item-row select,
+    .cr-item-row input {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+}

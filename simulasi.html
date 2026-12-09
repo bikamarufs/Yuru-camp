@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulasi Biaya - Yuru Camp</title>
+
+    <!-- CSS utama website -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- CSS khusus simulasi -->
+    <link rel="stylesheet" href="assets/css/simulasi.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <!--
+        Gunakan struktur navbar yang sama
+        dengan index.html milikmu.
+        -->
+    </header>
+
+    <!-- SIMULASI BIAYA -->
+    <main>
+        <section id="simulasi-biaya" class="cr-simulation">
+
+            <div class="cr-container">
+
+                <div class="cr-simulation-heading">
+                    <span class="cr-subtitle">
+                        RENCANAKAN PETUALANGANMU
+                    </span>
+
+                    <h2>Simulasi Biaya Camping</h2>
+
+                    <p>
+                        Pilih perlengkapan camping yang kamu butuhkan,
+                        tentukan jumlah dan durasi penyewaan.
+                        Kami akan menghitung estimasi biayanya untukmu.
+                    </p>
+                </div>
+
+                <div class="cr-calculator">
+
+                    <div class="cr-calculator-left">
+
+                        <h3>Daftar Perlengkapan</h3>
+
+                        <p class="cr-description">
+                            Tambahkan perlengkapan yang ingin kamu sewa.
+                        </p>
+
+                        <div id="cr-item-list"></div>
+
+                        <button
+                            type="button"
+                            id="cr-add-item"
+                            class="cr-add-button">
+                            + Tambah Perlengkapan
+                        </button>
+
+                        <div class="cr-duration">
+                            <label for="cr-days">
+                                Lama Penyewaan
+                            </label>
+
+                            <div class="cr-days-input">
+                                <input
+                                    type="number"
+                                    id="cr-days"
+                                    min="1"
+                                    value="2">
+                                <span>Hari</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="cr-calculator-right">
+
+                        <div class="cr-summary-icon"></div>
+
+                        <h3>Ringkasan Biaya</h3>
+
+                        <p class="cr-description">
+                            Estimasi biaya penyewaan perlengkapanmu.
+                        </p>
+
+                        <div id="cr-summary-list"></div>
+
+                        <div class="cr-summary-divider"></div>
+
+                        <div class="cr-summary-row">
+                            <span>Durasi Sewa</span>
+                            <strong id="cr-summary-days">2 Hari</strong>
+                        </div>
+
+                        <div class="cr-summary-row">
+                            <span>Jumlah Jenis Barang</span>
+                            <strong id="cr-summary-count">0 Barang</strong>
+                        </div>
+
+                        <div class="cr-total">
+                            <span>Total Estimasi</span>
+                            <h2 id="cr-total-price">Rp0</h2>
+                        </div>
+
+                        <p class="cr-disclaimer">
+                            *Harga merupakan estimasi dan dapat berubah
+                            sesuai ketentuan penyewaan.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <!-- Gunakan footer yang sama dengan index.html -->
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="assets/js/simulasi.js"></script>
+
+</body>
+</html>
