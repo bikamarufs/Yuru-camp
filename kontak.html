@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Yuru Camp</title>
+    
+    <!-- Font Awesome untuk Ikon WhatsApp, Instagram, TikTok, dll -->
+    <script src="https://kit.fontawesome.com/ec132a6d9d.js" crossorigin="anonymous"></script>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Utama Website & CSS Khusus Halaman Kontak -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/kontak.css">
+</head>
+
+<body>
+    <!-- =================================================================
+         BAGIAN HEADER & NAVIGASI (Konsisten dengan index.html & simulasi.html)
+         ================================================================= -->
+    <header class="header header--subpage">
+        <div class="container">
+            <nav class="nav" id="navigation">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="app-logo">
+                        <img src="svgs/logo.svg" alt="Camping web" class="app-logo__img">
+                        <span class="app-logo__text">Yuru Camp</span>
+                    </a>
+                    <ul class="menu">
+                        <li class="menu__item"><a href="index.html" class="menu__link">Beranda</a></li>
+                        <li class="menu__item"><a href="katalog.html" class="menu__link">Kategori Alat</a></li>
+                        <li class="menu__item"><a href="#" class="menu__link">Tentang kami</a></li>
+                        <li class="menu__item"><a href="keunggulan.html" class="menu__link">Keunggulan</a></li>
+                        <li class="menu__item"><a href="simulasi.html" class="menu__link">Simulasi Biaya</a></li>
+                        <!-- Class menu__link--active menandakan halaman Kontak sedang aktif -->
+                        <li class="menu__item"><a href="kontak.html" class="menu__link menu__link--active">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="nav__links">
+                    <a href="#" class="nav__link">Daftar</a>
+                    <a href="#" class="nav__link nav__link--border">Masuk</a>
+                </div>
+                <div class="nav__btn">
+                    <i class="fa fa-bars"></i>
+                    <i class="fa fa-times"></i>
+                </div>
+            </nav>
+
+            <!-- Judul Halaman Kontak -->
+            <div class="text-center py-5 text-white">
+                <h1 class="fw-bold display-5">Hubungi Kami</h1>
+                <p class="lead mx-auto" style="max-width: 600px;">
+                    Ada pertanyaan soal ketersediaan alat atau mau booking untuk akhir pekan? Terhubung langsung dengan tim Yuru Camp lewat media sosial di bawah ini.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================================================================
+         BAGIAN UTAMA: KARTU KONTAK LANGSUNG (WA, IG, TIKTOK) & FORMULIR
+         ================================================================= -->
+    <main class="py-5 kontak-section">
+        <div class="container">
+            
+            <!-- BARIS 1: 3 KARTU KONTAK SOSIAL MEDIA (LANGSUNG MENGARAH KE APLIKASI) -->
+            <div class="row g-4 mb-5">
+                
+                <!-- 1. KARTU WHATSAPP -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 social-card h-100 text-center p-4">
+                        <div class="social-icon-wrapper icon-wa mx-auto mb-3">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-1">WhatsApp Admin</h3>
+                        <p class="text-muted small mb-3">Respon cepat untuk cek stok alat, booking mendadak, & tanya lokasi basecamp.</p>
+                        
+                        <!-- UBAH NOMOR WA DI BAWAH INI: ganti '6281234567890' dengan nomor aktif (awali dengan 62) -->
+                        <div class="mt-auto">
+                            <span class="d-block fw-semibold text-dark mb-3">+62895413752231</span>
+                            <a href="https://wa.me/62895413752231?text=Halo%20Yuru%20Camp!%20Saya%20mau%20tanya%20seputar%20sewa%20alat%20camping." 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="btn btn-wa w-100 rounded-pill py-2 fw-semibold">
+                                <i class="fab fa-whatsapp me-2"></i>Chat Sekarang
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. KARTU INSTAGRAM -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 social-card h-100 text-center p-4">
+                        <div class="social-icon-wrapper icon-ig mx-auto mb-3">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-1">Instagram</h3>
+                        <p class="text-muted small mb-3">Lihat katalog foto terbaru, promo paket hemat pelajar, dan dokumentasi penyewa.</p>
+                        
+                        <!-- UBAH USERNAME IG DI BAWAH INI: ganti 'yurucamp.outdoor' sesuai username akunmu -->
+                        <div class="mt-auto">
+                            <span class="d-block fw-semibold text-dark mb-3">@yurucamp.outdoor</span>
+                            <a href="https://www.instagram.com/yurucamp.outdoor" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="btn btn-ig w-100 rounded-pill py-2 fw-semibold">
+                                <i class="fab fa-instagram me-2"></i>Buka Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. KARTU TIKTOK -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-4 social-card h-100 text-center p-4">
+                        <div class="social-icon-wrapper icon-tt mx-auto mb-3">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                        <h3 class="h5 fw-bold mb-1">TikTok</h3>
+                        <p class="text-muted small mb-3">Tonton tutorial cara pasang tenda, review perlengkapan, dan tips mendaki pemula.</p>
+                        
+                        <!-- UBAH USERNAME TIKTOK DI BAWAH INI: ganti '@yurucamp.id' sesuai username akunmu (tetap pakai @) -->
+                        <div class="mt-auto">
+                            <span class="d-block fw-semibold text-dark mb-3">@yurucamp.id</span>
+                            <a href="https://www.tiktok.com/@yurucamp.id" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="btn btn-tt w-100 rounded-pill py-2 fw-semibold">
+                                <i class="fab fa-tiktok me-2"></i>Kunjungi TikTok
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BARIS 2: INFORMASI BASECAMP & FORM KIRIM PESAN CEPAT KE WA -->
+            <div class="row g-4 align-items-stretch">
+                
+                <!-- KOLOM KIRI: INFO BASECAMP & JAM OPERASIONAL -->
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow-sm rounded-4 info-card h-100 p-4">
+                        <h3 class="h5 fw-bold mb-3">Basecamp Yuru Camp/ini juga cuman fiktif.</h3>
+                        <p class="text-muted small mb-4">
+                            Pengambilan dan pengembalian alat dilakukan langsung di basecamp kami. Pastikan konfirmasi terlebih dahulu sebelum datang.
+                        </p>
+
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="info-mini-icon me-3">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold mb-1">Alamat Pengambilan</h4>
+                                <!-- UBAH ALAMAT DI BAWAH INI -->
+                                <p class="text-muted small mb-0">Jl. Raya Camp No. 12, Dekat Kampus UMPRI, Pringsewu, Lampung/tokonya belum ada njir</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="info-mini-icon me-3">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold mb-1">Jam Operasional</h4>
+                                <!-- UBAH JAM BUKA DI BAWAH INI -->
+                                <p class="text-muted small mb-0">Senin – Minggu: 08.00 – 21.00 WIB</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start">
+                            <div class="info-mini-icon me-3">
+                                <i class="fas fa-id-card"></i>
+                            </div>
+                            <div>
+                                <h4 class="h6 fw-bold mb-1">Syarat Jaminan</h4>
+                                <p class="text-muted small mb-0">Wajib meninggalkan identitas asli yang masih berlaku (KTP / KTM / SIM).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KOLOM KANAN: FORMULIR PESAN LANGSUNG TERKIRIM KE WHATSAPP -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm rounded-4 info-card h-100 p-4">
+                        <h3 class="h5 fw-bold mb-1">Kirim Pesan Cepat</h3>
+                        <p class="text-muted small mb-4">Isi formulir di bawah ini, pesanmu akan otomatis diformat dan diarahkan ke WhatsApp Admin.</p>
+
+                        <form id="form-kontak-wa">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="nama-pengirim" class="form-label small fw-semibold">Nama Lengkap</label>
+                                    <input type="text" class="form-control rounded-3" id="nama-pengirim" placeholder="Contoh: Ma'ruf" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="topik-pesan" class="form-label small fw-semibold">Keperluan</label>
+                                    <select class="form-select rounded-3" id="topik-pesan">
+                                        <option value="Tanya Ketersediaan Alat">Tanya Ketersediaan Alat</option>
+                                        <option value="Booking Sewa Camping">Booking Sewa Camping</option>
+                                        <option value="Tanya Lokasi Basecamp">Tanya Lokasi Basecamp</option>
+                                        <option value="Kerja Sama / Event Kampus">Kerja Sama / Event Kampus</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="isi-pesan" class="form-label small fw-semibold">Pesan atau Pertanyaan</label>
+                                    <textarea class="form-control rounded-3" id="isi-pesan" rows="3" placeholder="Tulis alat yang ingin disewa atau tanggal rencana camping..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-yuru px-4 py-2 rounded-pill fw-semibold">
+                                        <i class="fas fa-paper-plane me-2"></i>Kirim via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- =================================================================
+         BAGIAN FOOTER (Konsisten dengan index.html)
+         ================================================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__copy text-center py-4">
+                All rights reserved &copy; 2026 created by KLOMPOK5
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <!-- =================================================================
+         SCRIPT SEDERHANA UNTUK FORMULIR PESAN CEPAT KE WHATSAPP
+         ================================================================= -->
+    <script>
+        // GANTI NOMOR WHATSAPP ADMIN DI SINI (Awali dengan 62, tanpa tanda + atau spasi)
+        const ADMIN_WA_NUMBER = "6281234567890";
+
+        document.getElementById("form-kontak-wa").addEventListener("submit", function (e) {
+            e.preventDefault(); // Mencegah halaman reload saat tombol diklik
+
+            const nama = document.getElementById("nama-pengirim").value.trim();
+            const topik = document.getElementById("topik-pesan").value;
+            const pesan = document.getElementById("isi-pesan").value.trim();
+
+            // Menyusun format pesan otomatis
+            const teksWA = `Halo Admin Yuru Camp!%0A%0A` +
+                           `*Nama:* ${encodeURIComponent(nama)}%0A` +
+                           `*Keperluan:* ${encodeURIComponent(topik)}%0A` +
+                           `*Pesan:* ${encodeURIComponent(pesan)}`;
+
+            // Membuka WhatsApp di tab baru
+            const urlWA = `https://wa.me/${ADMIN_WA_NUMBER}?text=${teksWA}`;
+            window.open(urlWA, "_blank");
+        });
+    </script>
+</body>
+
+</html>

@@ -1,134 +1,156 @@
-
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Simulasi Biaya - Yuru Camp</title>
-
-    <!-- CSS utama website -->
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <!-- CSS khusus simulasi -->
+    
+    <!-- Font Awesome untuk Ikon -->
+    <script src="https://kit.fontawesome.com/ec132a6d9d.js" crossorigin="anonymous"></script>
+    
+    <!-- Bootstrap 5 CSS (Wajib untuk grid & komponen responsif) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Utama Website & CSS Khusus Simulasi -->
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="assets/css/simulasi.css">
 </head>
 
 <body>
+    <!-- =================================================================
+         BAGIAN HEADER & NAVIGASI (Sama seperti index.html)
+         ================================================================= -->
+    <header class="header header--subpage">
+        <div class="container">
+            <nav class="nav" id="navigation">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="app-logo">
+                        <img src="svgs/logo.svg" alt="Camping web" class="app-logo__img">
+                        <span class="app-logo__text">Yuru Camp</span>
+                    </a>
+                    <ul class="menu">
+                        <li class="menu__item"><a href="index.html" class="menu__link">Beranda</a></li>
+                        <li class="menu__item"><a href="katalog.html" class="menu__link">Kategori Alat</a></li>
+                        <li class="menu__item"><a href="tentang-kami.html" class="menu__link">Tentang kami</a></li>
+                        <li class="menu__item"><a href="keunggulan.html" class="menu__link">Keunggulan</a></li>
+                        <!-- Class menu__link--active menandakan halaman yang sedang dibuka -->
+                        <li class="menu__item"><a href="simulasi.html" class="menu__link menu__link--active">Simulasi Biaya</a></li>
+                        <li class="menu__item"><a href="kontak.html" class="menu__link">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="nav__links">
+                    <a href="#" class="nav__link">Daftar</a>
+                    <a href="#" class="nav__link nav__link--border">Masuk</a>
+                </div>
+                <div class="nav__btn">
+                    <i class="fa fa-bars"></i>
+                    <i class="fa fa-times"></i>
+                </div>
+            </nav>
 
-    <!-- NAVBAR -->
-    <header>
-        <!--
-        Gunakan struktur navbar yang sama
-        dengan index.html milikmu.
-        -->
+            <!-- Judul Halaman Simulasi -->
+            <div class="text-center py-5 text-white">
+                <h1 class="fw-bold display-5">Simulasi Biaya Sewa</h1>
+                <p class="lead mx-auto" style="max-width: 600px;">
+                    Rencanakan budget petualanganmu. Pilih perlengkapan camping di bawah untuk melihat estimasi biaya sewa per 1 hari.
+                </p>
+            </div>
+        </div>
     </header>
 
-    <!-- SIMULASI BIAYA -->
-    <main>
-        <section id="simulasi-biaya" class="cr-simulation">
+    <!-- =================================================================
+         BAGIAN UTAMA: KALKULATOR SIMULASI BIAYA
+         ================================================================= -->
+    <main class="py-5 simulasi-section">
+        <div class="container">
+            <div class="row g-4">
+                
+                <!-- KOLOM KIRI (8 Bagian): DAFTAR ALAT CAMPING -->
+                <div class="col-lg-8">
+                    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                        <h2 class="h4 fw-bold mb-0 text-dark">1. Pilih Perlengkapan (Tarif 1 Hari)</h2>
+                        
+                        <!-- Input Pencarian Cepat -->
+                        <div class="search-box">
+                            <input type="text" id="search-alat" class="form-control form-control-sm" placeholder="Cari tenda, lampu, tas...">
+                        </div>
+                    </div>
 
-            <div class="cr-container">
-
-                <div class="cr-simulation-heading">
-                    <span class="cr-subtitle">
-                        RENCANAKAN PETUALANGANMU
-                    </span>
-
-                    <h2>Simulasi Biaya Camping</h2>
-
-                    <p>
-                        Pilih perlengkapan camping yang kamu butuhkan,
-                        tentukan jumlah dan durasi penyewaan.
-                        Kami akan menghitung estimasi biayanya untukmu.
-                    </p>
+                    <!-- Grid Kartu Alat (Akan diisi otomatis oleh file simulasi.js) -->
+                    <div class="row g-3" id="daftar-alat-container">
+                        <!-- Item akan dirender melalui JavaScript -->
+                    </div>
                 </div>
 
-                <div class="cr-calculator">
+                <!-- KOLOM KANAN (4 Bagian): RINGKASAN / STRUK ESTIMASI -->
+                <div class="col-lg-4">
+                    <!-- sticky-top membuat kotak struk tetap terlihat saat layar di-scroll -->
+                    <div class="card border-0 shadow-sm rounded-4 summary-card sticky-top" style="top: 24px;">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+                                <h3 class="h5 fw-bold mb-0">Rincian Sewa (1 Hari)</h3>
+                                <button type="button" id="btn-reset" class="btn btn-sm btn-outline-danger rounded-pill px-3">
+                                    Reset
+                                </button>
+                            </div>
 
-                    <div class="cr-calculator-left">
+                            <!-- Daftar barang yang dipilih -->
+                            <div id="selected-items-list" class="selected-list mb-3">
+                                <p class="text-muted text-center small my-4">
+                                    Belum ada alat yang dipilih.<br>Klik tombol <strong>+</strong> pada alat di samping.
+                                </p>
+                            </div>
 
-                        <h3>Daftar Perlengkapan</h3>
+                            <!-- Ringkasan Jumlah & Total Harga -->
+                            <div class="border-top pt-3">
+                                <div class="d-flex justify-content-between mb-2 text-muted small">
+                                    <span>Durasi Sewa</span>
+                                    <span class="fw-semibold text-dark">1 Hari (24 Jam)</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-3 text-muted small">
+                                    <span>Total Unit Barang</span>
+                                    <span class="fw-semibold text-dark" id="total-unit">0 Unit</span>
+                                </div>
 
-                        <p class="cr-description">
-                            Tambahkan perlengkapan yang ingin kamu sewa.
-                        </p>
+                                <div class="total-box p-3 rounded-3 mb-3 d-flex justify-content-between align-items-center">
+                                    <span class="fw-semibold">Estimasi Total</span>
+                                    <span class="h4 fw-bold mb-0 text-terracotta" id="total-harga">Rp 0</span>
+                                </div>
 
-                        <div id="cr-item-list"></div>
+                                <!-- Tombol Aksi Pesan via WhatsApp -->
+                                <button type="button" id="btn-pesan-wa" class="btn btn-yuru w-100 py-2 fw-semibold rounded-pill" disabled>
+                                    <i class="fab fa-whatsapp me-2"></i>Tanya Ketersediaan via WA
+                                </button>
 
-                        <button
-                            type="button"
-                            id="cr-add-item"
-                            class="cr-add-button">
-                            + Tambah Perlengkapan
-                        </button>
-
-                        <div class="cr-duration">
-                            <label for="cr-days">
-                                Lama Penyewaan
-                            </label>
-
-                            <div class="cr-days-input">
-                                <input
-                                    type="number"
-                                    id="cr-days"
-                                    min="1"
-                                    value="2">
-                                <span>Hari</span>
+                                <p class="text-muted mt-3 mb-0" style="font-size: 0.78rem; line-height: 1.4;">
+                                    *Catatan: Harga di atas adalah estimasi untuk penyewaan <strong>1 hari</strong>. Wajib membawa kartu identitas (KTP/KTM) saat pengambilan alat.
+                                </p>
                             </div>
                         </div>
-
                     </div>
-
-                    <div class="cr-calculator-right">
-
-                        <div class="cr-summary-icon"></div>
-
-                        <h3>Ringkasan Biaya</h3>
-
-                        <p class="cr-description">
-                            Estimasi biaya penyewaan perlengkapanmu.
-                        </p>
-
-                        <div id="cr-summary-list"></div>
-
-                        <div class="cr-summary-divider"></div>
-
-                        <div class="cr-summary-row">
-                            <span>Durasi Sewa</span>
-                            <strong id="cr-summary-days">2 Hari</strong>
-                        </div>
-
-                        <div class="cr-summary-row">
-                            <span>Jumlah Jenis Barang</span>
-                            <strong id="cr-summary-count">0 Barang</strong>
-                        </div>
-
-                        <div class="cr-total">
-                            <span>Total Estimasi</span>
-                            <h2 id="cr-total-price">Rp0</h2>
-                        </div>
-
-                        <p class="cr-disclaimer">
-                            *Harga merupakan estimasi dan dapat berubah
-                            sesuai ketentuan penyewaan.
-                        </p>
-
-                    </div>
-
                 </div>
-            </div>
 
-        </section>
+            </div>
+        </div>
     </main>
 
-    <!-- FOOTER -->
-    <footer>
-        <!-- Gunakan footer yang sama dengan index.html -->
+    <!-- =================================================================
+         BAGIAN FOOTER (Sama seperti index.html)
+         ================================================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__copy text-center py-4">
+                All rights reserved &copy; 2026 created by KLOMPOK5
+            </div>
+        </div>
     </footer>
 
-    <!-- JAVASCRIPT -->
-    <script src="assets/js/simulasi.js"></script>
-
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <!-- Script Logika Simulasi Biaya -->
+    <script src="js/simulasi.js"></script>
 </body>
+
 </html>
