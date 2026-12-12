@@ -11,3 +11,6 @@ just open IDE or code editor and run it, it dose not have any dependency.
 
 ## online demo
 [camping-site](https://amirhossein-gorzin.github.io/Camping-landing-page)
+
+
+hanya tuhan yang tau bagaimana kode ini berjalan bahkan ai pun bingung jika disuruh menjelaskan.

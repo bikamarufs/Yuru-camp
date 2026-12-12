@@ -1,0 +1,114 @@
+/* ==========================================================================
+   STYLING KHUSUS HALAMAN LOGIN & DAFTAR (BOOTSTRAP + TEMA YURU CAMP)
+   ========================================================================== */
+
+/* Memastikan ukuran font Bootstrap tetap proporsional dengan html { font-size: 62.5% } */
+.auth-section {
+    font-size: 1.6rem;
+    padding: 4rem 1.5rem 10rem;
+    margin-top: -12rem; /* Menumpuk kartu di atas lengkungan bawah header */
+    position: relative;
+    z-index: 10;
+}
+
+/* Header lebih ringkas untuk halaman Login & Daftar */
+.header--auth {
+    min-height: 36rem;
+}
+
+/* Kartu Form Utama */
+.auth-card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 2.5rem;
+    padding: 3.5rem 3rem;
+    box-shadow: 0 15px 35px rgba(59, 53, 55, 0.08);
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.auth-card__title {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 2.8rem;
+    color: #3B3537;
+    margin-bottom: 0.8rem;
+}
+
+.auth-card__subtitle {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.5rem;
+    color: #7A7472;
+    margin-bottom: 2.5rem;
+}
+
+/* Penyesuaian Input Form Bootstrap */
+.auth-card .form-label {
+    font-family: "Roboto Medium", sans-serif;
+    font-size: 1.4rem;
+    color: #343434;
+    margin-bottom: 0.6rem;
+}
+
+.auth-card .form-control {
+    font-size: 1.5rem;
+    padding: 1.2rem 1.6rem;
+    border-radius: 1.4rem;
+    border: 1px solid #E5DFDD;
+    background-color: #FAF4F2;
+    color: #343434;
+    transition: all 0.3s ease;
+}
+
+.auth-card .form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--orange);
+    box-shadow: 0 0 0 0.35rem rgba(231, 111, 81, 0.18);
+}
+
+/* Tombol Submit Aksen Yuru Camp */
+.btn-yuru-submit {
+    background-color: var(--orange);
+    color: #ffffff;
+    font-family: "Roboto Medium", sans-serif;
+    font-size: 1.6rem;
+    padding: 1.2rem 2rem;
+    border-radius: 10rem;
+    border: none;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.btn-yuru-submit:hover {
+    background-color: #d65a3c;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(231, 111, 81, 0.3);
+}
+
+/* Tautan Pindah Halaman (Daftar <-> Masuk) */
+.auth-switch {
+    font-size: 1.4rem;
+    color: #7A7472;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #d65a3c;
+    font-family: "Roboto Medium", sans-serif;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Penjaga agar Bootstrap tidak merusak style navbar dari style.css */
+.header--auth a {
+    text-decoration: none;
+}
+
+.header--auth ul {
+    margin-bottom: 0;
+    padding-left: 0;
+}

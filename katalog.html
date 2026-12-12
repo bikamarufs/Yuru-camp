@@ -2,271 +2,166 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://kit.fontawesome.com/ec132a6d9d.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
     <title>Yuru Camp - Katalog Alat Camping</title>
 </head>
 <body>
-
-<header class="header">
+<header class="header header--catalog">
     <div class="container">
         <nav class="nav" id="navigation">
             <div class="nav-wrapper">
                 <a href="index.html" class="app-logo">
-                    <img src="svgs/logo.svg" alt="Camping web" class="app-logo__img">
+                    <img src="svgs/logo.svg" alt="Yuru Camp" class="app-logo__img">
                     <span class="app-logo__text">Yuru Camp</span>
                 </a>
-
                 <ul class="menu">
-                    <li class="menu__item">
-                        <a href="index.html" class="menu__link">Beranda</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="katalog.html" class="menu__link menu__link--active">Kategori Alat</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="#" class="menu__link">Tentang kami</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="#" class="menu__link">Keunggulan</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="#" class="menu__link">Simulasi biaya</a>
-                    </li>
-                    <li class="menu__item">
-                        <a href="#" class="menu__link">Kontak</a>
-                    </li>
+                    <li class="menu__item"><a href="index.html" class="menu__link">Beranda</a></li>
+                    <li class="menu__item"><a href="katalog.html" class="menu__link menu__link--active">Kategori Alat</a></li>
+                    <li class="menu__item"><a href="index.html#tentang" class="menu__link">Tentang kami</a></li>
+                    <li class="menu__item"><a href="index.html#keunggulan" class="menu__link">Keunggulan</a></li>
+                    <li class="menu__item"><a href="#" class="menu__link">Simulasi biaya</a></li>
+                    <li class="menu__item"><a href="#kontak" class="menu__link">Kontak</a></li>
                 </ul>
             </div>
-
             <div class="nav__links">
-                <a href="#" class="nav__link">Daftar</a>
-                <a href="#" class="nav__link nav__link--border">Masuk</a>
+                <a href="daftar.html" class="nav__link">Daftar</a>
+                <a href="masuk.html" class="nav__link nav__link--border">Masuk</a>
             </div>
-
-            <div class="nav-menu">
-                <ul class="mobile-menu">
-                    <li class="mobile-menu__item"><a href="index.html" class="mobile-menu__link">Beranda</a></li>
-                    <li class="mobile-menu__item"><a href="katalog.html" class="mobile-menu__link">Kategori Alat</a></li>
-                    <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Tentang Kami</a></li>
-                    <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Keunggulan</a></li>
-                    <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Simulasi Biaya</a></li>
-                    <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Kontak</a></li>
-                </ul>
-
-                <div class="nav-menu__links">
-                    <a href="#" class="nav-menu__link">Daftar</a>
-                    <a href="#" class="nav-menu__link nav-menu__link--border">Masuk</a>
-                </div>
-            </div>
-
             <div class="nav__btn">
                 <i class="fa fa-bars"></i>
                 <i class="fa fa-times"></i>
             </div>
-              </nav>
+        </nav>
 
-        <!-- Bagian judul halaman katalog -->
-        <div class="header__content">
-
-            <h1 class="header__title">
-                Jelajahi Perlengkapan Camping
-            </h1>
-
-            <p class="header__caption">
-                Temukan berbagai perlengkapan camping yang bisa kamu sewa
-                sesuai kebutuhan. Mulai dari tenda, sleeping bag, tas carrier,
-                hingga perlengkapan pendukung lainnya.
+        <!-- Gunakan class header-content agar tulisan otomatis putih & rata tengah -->
+        <div class="header-content">
+            <h1 class="header-content__title">Jelajahi Perlengkapan Camping</h1>
+            <p class="header-content__caption">
+                Temukan berbagai perlengkapan camping yang bisa kamu sewa sesuai kebutuhan. Mulai dari tenda, sleeping bag, tas carrier, hingga perlengkapan pendukung lainnya.
             </p>
-
         </div>
-        <!-- Akhir judul halaman katalog -->
-
     </div>
-</header>
-<div class="header__content">
-
-    <!-- Judul utama halaman katalog -->
-    <h1 class="header__title">
-        Jelajahi Perlengkapan Camping
-    </h1>
-
-    <!-- Deskripsi singkat tentang layanan penyewaan alat camping -->
-    <p class="header__caption">
-        Temukan berbagai perlengkapan camping yang bisa kamu sewa
-        sesuai kebutuhan. Mulai dari tenda, sleeping bag, tas carrier,
-        hingga perlengkapan pendukung lainnya.
-    </p>
-
-</div>
-<!-- Akhir bagian konten pembuka halaman katalog -->
 </header>
 
 <main class="main">
     <div class="container">
-
-        <section class="destinations">
-            <img src="svgs/destination.svg" alt="" class="destinations__logo">
-
-            <h2 class="destinations__title">
-                Katalog Peralatan Camping
-            </h2>
-
-            <div class="catalog-search">
-                <input type="text" id="searchProduct" placeholder="Cari perlengkapan camping...">
-            </div>
-
-            <div class="destinations__places">
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image1.jpg" alt="Zempire Pronto 5 Tent" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">Rp200K/hari</div>
-                    </div>
-                    <h3 class="place__title">Zempire Pronto 5 Tent</h3>
-                    <p class="place__caption">Tenda Pronto merupakan tenda camping paling ringkas yang ditawarkan oleh Zempire. Meskipun begitu, dengan luas lantai sekitar 84 kaki persegi (±7,8 m²), tenda ini tetap memberikan ruang yang cukup nyaman untuk digunakan. Pronto 5 bahkan dilengkapi dengan kanopi tambahan bergaya gull-wing (sayap burung camar) yang menyatu dengan tenda. Saat cuaca cerah, kanopi ini bisa menjadi tempat bersantai yang luas dan teduh. Ketika ditutup, area tersebut juga dapat diubah menjadi ruang terlindung dari cuaca, lengkap dengan pintu di kedua sisinya.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image2.jpg" alt="Sleep sack" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">50k/hari</div>
-                    </div>
-                    <h3 class="place__title">Sleep sack</h3>
-                    <p class="place__caption">Tidur lebih hangat dan nyenyak di alam bebas dengan Sleep Sack 1000 2.0 dari EIGER Mountaineering. Sleeping bag ini dirancang untuk memberikan kenyamanan maksimal saat camping, dengan bahan poliester yang tahan lama namun tetap ringan. Dilengkapi teknologi Tropic Warm, kantong tidur ini membantu menjaga suhu tubuh tetap stabil saat malam mulai dingin. Praktis dibawa ke mana saja berkat tas penyimpanannya, menjadikan sleeping bag ini solusi ideal untuk kamu yang butuh istirahat berkualitas saat bertualang.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image3.jpg" alt="Zulu 45" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">75k/hari</div>
-                    </div>
-                    <h3 class="place__title">zulu-45</h3>
-                    <p class="place__caption">Cukup besar untuk bermalam, namun tetap ringan untuk pendakian harian (day hike), Zulu 45 adalah tas yang memberikan kenyamanan di segala medan. Tas ini menggunakan suspensi FreeFloat yang dinamis mengikuti gerak tubuh. Dengan tampilan yang atletis, fitur yang dapat disesuaikan sesuai kebutuhan, serta material berkualitas pilihan, tas ini berada di posisi yang pas antara daypack dan tas untuk pendakian semalam.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image4.jpg" alt="Garuda Shoes" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">50k/hari</div>
-                    </div>
-                    <h3 class="place__title">Garuda Shoes</h3>
-                    <p class="place__caption">Dirancang untuk performa optimal, sepatu Garuda siap mendukung pergerakanmu saat beraktivitas di alam terbuka, berolahraga, maupun saat membutuhkan kelincahan di area shooting range, baik indoor maupun outdoor. Dikembangkan melalui kolaborasi bersama Eric Grauffel, petembak kelas dunia asal Prancis dan Juara Bertahan Dunia IPSC, sepatu ini dibekali fitur-fitur fungsional untuk menjawab kebutuhan akan presisi, kontrol, dan kelincahan.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image5.jpg" alt="Head lamp Eiger" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">25k/hari</div>
-                    </div>
-                    <h3 class="place__title">Head lamp eiger</h3>
-                    <p class="place__caption">Head lamp yang berfungsi untuk menerangi masa depanmu yang gelap itu</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image6.jpg" alt="Tracking pole Eiger" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">35k/hari</div>
-                    </div>
-                    <h3 class="place__title">Tracking pole eiger</h3>
-                    <p class="place__caption">Tracking pole yang dirancang untuk memberikan stabilitas dan kontrol optimal saat beraktivitas di alam terbuka</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image7.jpg" alt="Jaket Consina" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">40k/hari</div>
-                    </div>
-                    <h3 class="place__title">jaket gopcore consina</h3>
-                    <p class="place__caption">Consina Arkara Jaket Gunung Gorpcore Goretex 3 Layer Fabric | Hiking Urban Outdoor Waterproof Windproof. Menggunakan bahan premium 3 layers fabric, Consina Arkara memastikan pendakian dan perjalananmu nyaman dan aman. Premium 3 layers material bekerja melindungi tubuh dari air dan angin dari luar, sekaligus melepas panas dan uap tubuh dengan fungsi breathable-nya. Fungsi breathable ini dimungkinkan karena lapisan three layers sudah dilengkapi dengan bahan membran di lapisan tengah. Membran membuat uap keringat dapat tersalurkan keluar tubuh saat jaket dikenakan.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image8.jpg" alt="Nesting" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">20k/hari</div>
-                    </div>
-                    <h3 class="place__title">Nesting</h3>
-                    <p class="place__caption">Berguna untuk memasak makanan di luar ruangan</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image9.jpg" alt="Licuala Lantern" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">30k/hari</div>
-                    </div>
-                    <h3 class="place__title">LICUALA LANTERN 400LM</h3>
-                    <p class="place__caption">Licuala Lantern 400 LM, alat penerangan yang ringkas dan praktis untuk dibawa saat hiking, trekking, camping, traveling, maupun penggunaan sehari-hari. Lampu portable ini terbuat dari material plastik PP yang ringan, dipadukan dengan rubber untuk perlindungan ekstra dari gesekan dan benturan ringan.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image10.jpg" alt="Strato Lightweight Cot" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">40k/hari</div>
-                    </div>
-                    <h3 class="place__title">STRATO LIGHTWEIGHT COT</h3>
-                    <p class="place__caption">Dukung petualanganmu dengan Strato Lighweight Cot. Cot dari EIGER Mountaineering ini bisa diandalkan untuk backpacking, berkemah, atau menikmati liburan akhir pekan di alam bebas</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image11.jpg" alt="Matras Cacing" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">30k/hari</div>
-                    </div>
-                    <h3 class="place__title">MATRAS CACING</h3>
-                    <p class="place__caption">Beri dirimu kenyamanan ekstra saat camping atau berkegiatan outdoor dengan Matras Cacing. Dengan bahan yang nyaman, desain sederhana, dan tali pengikat yang memudahkan mobilitas, matras mountaineering ini siap menemani setiap petualanganmu.</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-                <div class="place">
-                    <div class="place__banner">
-                        <img src="images/image12.jpg" alt="Emergency Sleeping Bag" class="place__img">
-                        <div class="place__like"></div>
-                        <div class="place__price">20k/hari</div>
-                    </div>
-                    <h3 class="place__title">EMERGENCY SLEEPING BAG</h3>
-                    <p class="place__caption">Lindungi tubuh dari dinginnya malam dengan Emergency Sleeping Bag dari EIGER Mountaineering. Dirancang sebagai perlengkapan esensial saat berkemah atau ekspedisi, sleeping bag ini membantu menjaga suhu tubuh tetap stabil berkat material reflektifnya</p>
-                    <a href="#" class="btn place__link">Read more</a>
-                </div>
-
-            </div>
-
-            <a href="#" class="btn destinations__btn">View all</a>
+        <!-- Tab Filter Kategori (Menumpuk di atas lengkungan header seperti .services di index.html) -->
+        <section class="category-filter">
+            <button class="category-filter__btn category-filter__btn--active" data-filter="semua">Semua Alat</button>
+            <button class="category-filter__btn" data-filter="tenda">Tenda & Shelter</button>
+            <button class="category-filter__btn" data-filter="tidur">Alat Tidur</button>
+            <button class="category-filter__btn" data-filter="masak">Alat Masak</button>
+            <button class="category-filter__btn" data-filter="carrier">Tas & Hiking</button>
         </section>
 
+        <!-- Daftar Kartu Alat (Memakai class .destinations__places & .place agar desain konsisten) -->
+        <section class="catalog-section">
+            <div class="destinations__places">
+                <!-- Item 1: Tenda -->
+                <div class="place" data-category="tenda">
+                    <div class="place__banner">
+                        <img src="images/image1.jpg" alt="Tenda Dome 4 Orang" class="place__img">
+                        <span class="place__badge">Tenda</span>
+                        <div class="place__price">Rp200k/hari</div>
+                    </div>
+                    <h3 class="place__title">Tenda Dome Kapasitas 4P</h3>
+                    <p class="place__caption">Double layer, tahan hujan deras, frame fiber kuat & mudah dipasang.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+
+                <!-- Item 2: Carrier -->
+                <div class="place" data-category="carrier">
+                    <div class="place__banner">
+                        <img src="images/image3.jpg" alt="Tas Carrier 60L" class="place__img">
+                        <span class="place__badge">Tas & Hiking</span>
+                        <div class="place__price">Rp75k/hari</div>
+                    </div>
+                    <h3 class="place__title">Tas Carrier 60L + Raincover</h3>
+                    <p class="place__caption">Backsystem empuk dengan rangka aluminium, nyaman untuk pendakian 2-3 hari.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+
+                <!-- Item 3: Alat Tidur -->
+                <div class="place" data-category="tidur">
+                    <div class="place__banner">
+                        <img src="images/image2.jpg" alt="Sleeping Bag Polar" class="place__img">
+                        <span class="place__badge">Alat Tidur</span>
+                        <div class="place__price">Rp50k/hari</div>
+                    </div>
+                    <h3 class="place__title">Sleeping Bag Polar Tebal</h3>
+                    <p class="place__caption">Bahan dalam polar hangat, model mummy/tikar, bersih dan wangi.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+
+                <!-- Item 4: Alat Masak -->
+                <div class="place" data-category="masak">
+                    <div class="place__banner">
+                        <img src="images/image8.jpg" alt="Kompor Portable & Nesting" class="place__img">
+                        <span class="place__badge">Alat Masak</span>
+                        <div class="place__price">Rp 20k/hari</div>
+                    </div>
+                    <h3 class="place__title">Paket Kompor + Nesting</h3>
+                    <p class="place__caption">Kompor kotak windproof beserta panci, wajan, dan mangkuk set untuk 3-4 orang.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+
+                <!-- Item 5: Alat Tidur -->
+                <div class="place" data-category="tidur">
+                    <div class="place__banner">
+                        <img src="images/image11.jpg" alt="Matras Spons" class="place__img">
+                        <span class="place__badge">Alat Tidur</span>
+                        <div class="place__price">Rp10k/hari</div>
+                    </div>
+                    <h3 class="place__title">Matras Spons Gulung</h3>
+                    <p class="place__caption">Alas tidur anti lembap, ringan dibawa dan sudah dilengkapi tali pengikat.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+
+                <!-- Item 6: Tas & Hiking -->
+                <div class="place" data-category="carrier">
+                    <div class="place__banner">
+                        <img src="images/image5.jpg" alt="Headlamp & Trekking Pole" class="place__img">
+                        <span class="place__badge">Headlamp & Trekking</span>
+                        <div class="place__price">Rp25k/hari</div>
+                    </div>
+                    <h3 class="place__title">Headlamp LED Waterproof</h3>
+                    <p class="place__caption">Cahaya terang jarak jauh dengan mode redup & SOS, baterai tahan lama.</p>
+                    <a href="#" class="btn place__link">Sewa Sekarang</a>
+                </div>
+            </div>
+        </section>
     </div>
 </main>
 
-<footer class="footer">
-    <div class="container">
-        <div class="footer__copy">
-            All rights reserved &copy 2026 created by KLOMPOK5
-        </div>
-    </div>
+<!-- Gunakan footer yang sama persis dengan index.html -->
+<footer class="footer" id="kontak">
+    <!-- Isi footer kamu di sini -->
 </footer>
 
+<!-- Script Filter Kategori Langsung Jalan Tanpa Reload -->
+<script>
+    const filterButtons = document.querySelectorAll('.category-filter__btn');
+    const productCards = document.querySelectorAll('.place');
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            filterButtons.forEach(btn => btn.classList.remove('category-filter__btn--active'));
+            button.classList.add('category-filter__btn--active');
+
+            const filterValue = button.getAttribute('data-filter');
+
+            productCards.forEach(card => {
+                if (filterValue === 'semua' || card.getAttribute('data-category') === filterValue) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+</script>
 <script src="script.js"></script>
 </body>
 </html>

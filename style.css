@@ -1130,3 +1130,101 @@ a{
         margin: 1rem auto 3rem;
     }
 }
+
+/*===================================*/
+/*  Styling Khusus Halaman Katalog   */
+/*===================================*/
+
+/* Tinggi header katalog dibuat sedikit lebih ringkas dari beranda */
+.header--catalog {
+    min-height: 52rem;
+}
+
+.header--catalog .header-content__title {
+    max-width: 65rem;
+}
+
+.header--catalog .header-content__caption {
+    max-width: 62rem;
+}
+
+/* Wadah Tombol Kategori (Mengambang di perbatasan header & main) */
+.category-filter {
+    margin-top: -4rem;
+    margin-bottom: 5rem;
+    background-color: white;
+    padding: 1.5rem 2rem;
+    border-radius: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+    box-shadow: 0 10px 25px rgba(59, 53, 55, 0.06);
+}
+
+.category-filter__btn {
+    border: 1px solid #E5E5E5;
+    background-color: #FAF4F2;
+    color: #343434;
+    font-family: "Roboto Medium", sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 2.2rem;
+    border-radius: 10rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.category-filter__btn:hover,
+.category-filter__btn--active {
+    background-color: var(--orange);
+    color: white;
+    border-color: var(--orange);
+}
+
+/* Badge label kategori di pojok kiri atas foto alat */
+.place__badge {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background-color: rgba(52, 52, 52, 0.8);
+    color: white;
+    font-size: 1.2rem;
+    font-family: "Roboto Medium", sans-serif;
+    padding: 0.4rem 1.2rem;
+    border-radius: 1rem;
+}
+
+/* Penyesuaian kartu agar rata tengah & tombol sewa lebih menonjol saat di-hover */
+.catalog-section {
+    padding-bottom: 10rem;
+    text-align: center;
+}
+
+.destinations__places {
+    justify-content: center;
+    gap: 2rem;
+}
+
+.place {
+    flex-grow: 0; /* Mencegah kartu melar sendirian saat hasil filter berjumlah 1 atau 2 */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.place:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(59, 53, 55, 0.08);
+}
+
+.place__price {
+    width: max-content;
+    font-family: "Roboto Medium", sans-serif;
+}
+
+.place__link {
+    transition: all 0.3s ease;
+}
+
+.place__link:hover {
+    background-color: var(--orange);
+    color: white;
+}
