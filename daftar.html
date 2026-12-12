@@ -53,35 +53,38 @@
                         <p class="auth-card__subtitle">Daftar sekarang dan nikmati kemudahan sewa alat camping.</p>
                     </div>
 
+                    <!-- Kotak Keterangan Error / Berhasil -->
+                    <div id="regAlert" class="alert d-none" role="alert"></div>
+
                     <form id="formDaftar" novalidate>
                         <div class="mb-3">
                             <label for="regNama" class="form-label">Nama Lengkap</label>
-                            <input type="text" class="form-control" id="regNama" placeholder="Contoh: Bika Ma'ruf" required>
+                            <input type="text" class="form-control" id="regNama" placeholder="Contoh: Bika Ma'ruf">
                         </div>
 
                         <div class="row g-3 mb-3">
                             <div class="col-md-6">
                                 <label for="regEmail" class="form-label">Email</label>
-                                <input type="email" class="form-control" id="regEmail" placeholder="nama@email.com" required>
+                                <input type="email" class="form-control" id="regEmail" placeholder="nama@email.com">
                             </div>
                             <div class="col-md-6">
                                 <label for="regWa" class="form-label">No. WhatsApp</label>
-                                <input type="tel" class="form-control" id="regWa" placeholder="0812xxxxxxxx" required>
+                                <input type="tel" class="form-control" id="regWa" placeholder="0812xxxxxxxx">
                             </div>
                         </div>
 
                         <div class="mb-3">
                             <label for="regPassword" class="form-label">Kata Sandi</label>
-                            <input type="password" class="form-control" id="regPassword" placeholder="Minimal 8 karakter" required>
+                            <input type="password" class="form-control" id="regPassword" placeholder="Minimal 8 karakter">
                         </div>
 
                         <div class="mb-4">
                             <label for="regConfirmPassword" class="form-label">Konfirmasi Kata Sandi</label>
-                            <input type="password" class="form-control" id="regConfirmPassword" placeholder="Ulangi kata sandi" required>
+                            <input type="password" class="form-control" id="regConfirmPassword" placeholder="Ulangi kata sandi">
                         </div>
 
                         <div class="form-check mb-4" style="font-size: 1.4rem;">
-                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <input class="form-check-input" type="checkbox" id="agreeTerms">
                             <label class="form-check-label text-secondary" for="agreeTerms">
                                 Saya menyetujui syarat & ketentuan penyewaan Yuru Camp
                             </label>
@@ -100,10 +103,8 @@
 
     <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/auth.js"></script>
     <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/auth.js"></script>
-<script src="script.js"></script>
 </body>
 
 </html>
