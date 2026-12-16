@@ -796,7 +796,7 @@ a {
 
 }
 
-.newsletter__banner {}
+
 
 .newsletter__img {
     width: 100%;
@@ -818,10 +818,7 @@ a {
     padding-top: 10rem;
 }
 
-.footer__wrapper {
-    /*display: flex;*/
-    /*justify-content: space-between;*/
-}
+
 
 .footer__left {
     max-width: 60rem;
@@ -838,7 +835,7 @@ a {
     margin-bottom: 1rem;
 }
 
-.footer-content__caption {}
+
 
 .footer-app {
     display: none;
@@ -853,7 +850,7 @@ a {
     margin-right: 1rem;
 }
 
-.footer-app__img {}
+
 
 .footer__right {
     display: -webkit-box;
@@ -866,15 +863,14 @@ a {
     flex-wrap: wrap;
 }
 
-.footer-list {
+.f.footer__wrapperooter-list {
     width: 16rem;
     margin-left: 1rem;
     margin-bottom: 1rem;
 }
 
-.footer-pages {}
 
-.footer-pages__item {}
+
 
 .footer-pages__link {
     color: #3B3537;
