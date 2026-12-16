@@ -181,3 +181,12 @@
         height: 22rem;
     }
 }
+
+.keunggulan-cta:focus-visible {
+    outline: 3px solid #3B3537;
+    outline-offset: 4px;
+}
+
+.keunggulan-card:focus-within {
+    box-shadow: 0 0 0 3px rgba(231, 111, 81, .35);
+}
